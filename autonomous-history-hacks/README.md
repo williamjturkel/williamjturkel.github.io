@@ -16,6 +16,8 @@ Get new posts by email (choose every post or a monthly digest, unsubscribe anyti
 
 ### 2026
 
+* Dec 26 &middot; **[Simulating Historical Processes, Part 3](posts/20261226-simulating-historical-processes-part-3.md)**  
+  Why AI is already a historical discipline, how turning language models into footnoted simulators opens the black box of interpretation, and why defending historical integrity in an age of synthetic pasts requires verifiable provenance.
 * Dec 25 &middot; **[Simulating Historical Processes, Part 2](posts/20261225-simulating-historical-processes-part-2.md)**  
   From counterfactual thought experiments and Noël Bonneuil's viability theory to procedural rhetoric and Historical Problem Spaces: how historians and game designers already think in families of processes.
 * Dec 24 &middot; **[Simulating Historical Processes, Part 1](posts/20261224-simulating-historical-processes-part-1.md)**  

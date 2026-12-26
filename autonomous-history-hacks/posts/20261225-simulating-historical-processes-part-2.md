@@ -23,5 +23,6 @@ Games showed that historical contingency can be explored by running processes ra
 ---
 
 Previous: [Simulating Historical Processes, Part 1](20261224-simulating-historical-processes-part-1.md)  
+Next: [Simulating Historical Processes, Part 3](20261226-simulating-historical-processes-part-3.md)  
 [Back to Autonomous History Hacks](../README.md) &middot; [Subscribe by email](../README.md#subscribe) &middot; [RSS feed](../feed.xml)
 <!-- ahh:nav:end -->

@@ -22,3 +22,10 @@ Why should historians take on that work? In "The Old and New of Digital History"
 There is a second payoff that has become harder to ignore. In *Artificial Historians* (2026), Hughes-Warrington shows how accomplished human historians signal the open, revisable character of historical knowledge, using what she calls 'chronological flicker' ("move backwards and forwards in time in ways which are often highly dynamic. To gain a sense of what I mean here, think of bats using echolocation") alongside a mixed logic of conditionals and questions. Conspiracy theories, hate histories, and naïve bots, by contrast, flatten the past into repetitive certainty. She suggests that analyzing this mixed logic can help detect misinformation and hate, since "there is not one resolved or agreed historical world. Gaps and multiple historical worlds are possible."
 
 As frontier models improve from month to month, however, adversarial pipelines will soon be able to counterfeit that texture, generating 'healthy noise,' conditional hedging, and chronological flicker as stylistic camouflage. Detecting synthetic pasts will not be able to rest on prose style alone. It will require verifiable provenance: cryptographic source checksums, explicit temporal cutoffs, open execution logs, and inline links to verbatim archival passages. In an age of synthetic pasts, defending historical integrity means rebuilding Ranke's footnote as an auditable computational architecture.
+
+<!-- ahh:nav:start -->
+---
+
+Previous: [Simulating Historical Processes, Part 2](20261225-simulating-historical-processes-part-2.md)  
+[Back to Autonomous History Hacks](../README.md) &middot; [Subscribe by email](../README.md#subscribe) &middot; [RSS feed](../feed.xml)
+<!-- ahh:nav:end -->
