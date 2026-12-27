@@ -27,5 +27,6 @@ As frontier models improve from month to month, however, adversarial pipelines w
 ---
 
 Previous: [Simulating Historical Processes, Part 2](20261225-simulating-historical-processes-part-2.md)  
+Next: [The SIGMA Wargames, Part 1](20261227-the-sigma-wargames-part-1.md)  
 [Back to Autonomous History Hacks](../README.md) &middot; [Subscribe by email](../README.md#subscribe) &middot; [RSS feed](../feed.xml)
 <!-- ahh:nav:end -->

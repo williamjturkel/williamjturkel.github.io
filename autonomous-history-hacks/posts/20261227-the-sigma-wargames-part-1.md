@@ -9,7 +9,7 @@ To put the ideas from the last three posts to work on a real historical testbed,
 
 Wargames are sometimes called "paper time machines": structured thought experiments that combine history, modeling, and competitive judgment to examine how capabilities, logistics, politics, and chance interact. Most people picture hex maps, cardboard counters, and combat results tables (the tradition surveyed in Peter Perla's *The Art of Wargaming*, 1990; James Dunnigan's *The Complete Wargames Handbook*, 1992; Pat Harrigan and Matthew Kirschenbaum's edited volume *Zones of Control*, 2016; and Matthew Caffrey's *On Wargaming*, 2019). The SIGMA games belonged to a different genre. Conducted by the Joint War Games Agency (JWGA) of the Joint Chiefs of Staff, they were seminar-style politico-military exercises centered on senior crisis decision-making across military operations, alliance diplomacy, intelligence ambiguity, and escalation risk. What made them unusual was who sat at the table: National Security Advisor McGeorge Bundy, Chairman of the Joint Chiefs General Earle Wheeler, Air Force Chief of Staff General Curtis LeMay, CIA Director John McCone, and Deputy Secretary of Defense Cyrus Vance, among dozens of others.
 
-[![Cover of McGeorge Bundy's declassified copy of the SIGMA II-64 Fact Book](selected/sigma-ii-64-fact-book-thumb.jpg)](selected/sigma-ii-64-fact-book.jpg)  
+[![Cover of McGeorge Bundy's declassified copy of the SIGMA II-64 Fact Book](../images/20261227-the-sigma-wargames-part-1-sigma-ii-64-fact-book-thumb.jpg)](../images/20261227-the-sigma-wargames-part-1-sigma-ii-64-fact-book.jpg)  
 _Cover of McGeorge Bundy's copy (Copy 12 of 75) of the Joint War Games Agency's SIGMA II-64 Fact Book, September 1964 (declassified, Lyndon B. Johnson Presidential Library). Click for full size._
 
 The bureaucratic context leading into 1964 matters here. American strategy rested on containment and the 'domino theory,' treating South Vietnam not as a local counterinsurgency but as a test of credibility against Soviet and Chinese expansion (Harold Ford, *CIA and the Vietnam Policymakers*, 1998). After Kennedy's assassination, President Johnson inherited a deteriorating Saigon government while gearing up for the November 1964 election, pulling Vietnam decisions into a small consensus circle. Analysts at the CIA and the State Department's Bureau of Intelligence and Research kept warning that airpower alone could not fix Saigon's political base, yet senior officials filtered out estimates they did not want to hear. As INR Director Thomas L. Hughes remarked (quoted in Thomas Reinstein's 2018 Temple University dissertation), officials used intelligence "the way a drunk uses a lamp post: for support, rather than illumination." Looking for a middle road between withdrawal and a land war with China, civilian officials leaned on economist Thomas Schelling's bargaining theory and 'graduated pressure,' hoping calibrated strikes would signal resolve and persuade Hanoi to back down (Mai Elliott, *RAND in Southeast Asia*, 2010).
@@ -21,3 +21,10 @@ Reading the declassified JWGA records alongside revisionist scholarship, however
 Treating SIGMA as a prophecy falls straight back into the hindsight trap. What makes the declassified records so valuable is the opposite: they show senior decision-makers confronting an open future in September 1964 without knowing how the decade would end.
 
 P.S. On Christmas I used Gemini and Claude to decipher the writing in a diary that had remained unread for 100 years. Details to follow in early 2027.
+
+<!-- ahh:nav:start -->
+---
+
+Previous: [Simulating Historical Processes, Part 3](20261226-simulating-historical-processes-part-3.md)  
+[Back to Autonomous History Hacks](../README.md) &middot; [Subscribe by email](../README.md#subscribe) &middot; [RSS feed](../feed.xml)
+<!-- ahh:nav:end -->
