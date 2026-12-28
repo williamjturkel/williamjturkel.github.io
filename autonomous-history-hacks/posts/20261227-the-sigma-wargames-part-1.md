@@ -26,5 +26,6 @@ P.S. On Christmas I used Gemini and Claude to decipher the writing in a diary th
 ---
 
 Previous: [Simulating Historical Processes, Part 3](20261226-simulating-historical-processes-part-3.md)  
+Next: [The SIGMA Wargames, Part 2](20261228-the-sigma-wargames-part-2.md)  
 [Back to Autonomous History Hacks](../README.md) &middot; [Subscribe by email](../README.md#subscribe) &middot; [RSS feed](../feed.xml)
 <!-- ahh:nav:end -->

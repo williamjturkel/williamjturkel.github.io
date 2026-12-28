@@ -16,6 +16,8 @@ Get new posts by email (choose every post or a monthly digest, unsubscribe anyti
 
 ### 2026
 
+* Dec 28 &middot; **[The SIGMA Wargames, Part 2](posts/20261228-the-sigma-wargames-part-2.md)**  
+  Inside SIGMA II-64, our archival test case: Pentagon Room BC942A, the 58-person two-tier cast across fifteen agencies, the asymmetric April 1965 scenario, and how three moves unfolded in September 1964.
 * Dec 27 &middot; **[The SIGMA Wargames, Part 1](posts/20261227-the-sigma-wargames-part-1.md)**  
   Introducing our collaborative testbed: the classified 1960s Pentagon SIGMA wargames on Vietnam, their Cold War bureaucratic context, and the historiographical debate between popular prophecy narratives and archival caution.
 * Dec 26 &middot; **[Simulating Historical Processes, Part 3](posts/20261226-simulating-historical-processes-part-3.md)**  

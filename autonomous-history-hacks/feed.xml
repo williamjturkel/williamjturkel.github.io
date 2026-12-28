@@ -6,9 +6,22 @@
     <atom:link href="https://williamjturkel.net/autonomous-history-hacks/feed.xml" rel="self" type="application/rss+xml" />
     <description>AI methods for the infinite archive, by William J. Turkel.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:00:00 -0500</lastBuildDate>
     <managingEditor>william.j.turkel@gmail.com (William J. Turkel)</managingEditor>
 
+    <item>
+      <title>The SIGMA Wargames, Part 2</title>
+      <link>https://williamjturkel.net/autonomous-history-hacks/posts/20261228-the-sigma-wargames-part-2.html</link>
+      <guid isPermaLink="true">https://williamjturkel.net/autonomous-history-hacks/posts/20261228-the-sigma-wargames-part-2.html</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 -0500</pubDate>
+      <author>william.j.turkel@gmail.com (William J. Turkel)</author>
+      <category>AI</category>
+      <category>History &amp; Theory</category>
+      <category>SIGMA</category>
+      <category>Wargaming</category>
+      <category>Vietnam War</category>
+      <description>Inside SIGMA II-64, our archival test case: Pentagon Room BC942A, the 58-person two-tier cast across fifteen agencies, the asymmetric April 1965 scenario, and how three moves unfolded in September 1964.</description>
+    </item>
     <item>
       <title>The SIGMA Wargames, Part 1</title>
       <link>https://williamjturkel.net/autonomous-history-hacks/posts/20261227-the-sigma-wargames-part-1.html</link>
