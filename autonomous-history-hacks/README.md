@@ -16,6 +16,8 @@ Get new posts by email (choose every post or a monthly digest, unsubscribe anyti
 
 ### 2026
 
+* Dec 29 &middot; **[Building SIGMA II-64 v2, Part 1](posts/20261229-building-sigma-ii-64-v2-part-1.md)**  
+  Auditing an earlier prototype against the LBJ Library records, scaling the SIGMA source collection to 13.36 million words in SQLite, modeling American Red Team players, and replacing hindsight formulas with Matrix Game adjudication.
 * Dec 28 &middot; **[The SIGMA Wargames, Part 2](posts/20261228-the-sigma-wargames-part-2.md)**  
   Inside SIGMA II-64, our archival test case: Pentagon Room BC942A, the 58-person two-tier cast across fifteen agencies, the asymmetric April 1965 scenario, and how three moves unfolded in September 1964.
 * Dec 27 &middot; **[The SIGMA Wargames, Part 1](posts/20261227-the-sigma-wargames-part-1.md)**  

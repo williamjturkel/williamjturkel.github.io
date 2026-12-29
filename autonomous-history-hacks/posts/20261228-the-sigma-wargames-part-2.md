@@ -30,5 +30,6 @@ For our purposes, SIGMA II-64 gives us something rare in modern history: an unre
 ---
 
 Previous: [The SIGMA Wargames, Part 1](20261227-the-sigma-wargames-part-1.md)  
+Next: [Building SIGMA II-64 v2, Part 1](20261229-building-sigma-ii-64-v2-part-1.md)  
 [Back to Autonomous History Hacks](../README.md) &middot; [Subscribe by email](../README.md#subscribe) &middot; [RSS feed](../feed.xml)
 <!-- ahh:nav:end -->

@@ -18,3 +18,10 @@ With the archive in place behind those views, we made two design changes to brin
 Second, we replaced `v1`'s hindsight formulas with a Matrix Game adjudicator. In tabletop Matrix Games (popularized by Chris Engle in the 1980s), players propose an action, state its intended effect, and give reasons why it should succeed, while opponents argue why it should fail or misfire. In `v2`, Control retrieves physical and logistical passages from the *Fact Book* (port lighterage capacity, overland supply lines through Laos, monsoon calendars, SEATO treaty language), issues Highest Executive Authority rulings for Johnson, Khanh, Mao, and Ho, weighs Blue and Red's arguments, and assigns each contested action to one of five probability tiers from `0.15` to `0.85`. Python rolls seeded dice against those thresholds to resolve outcomes from decisive success to backfire, and Control writes separate asymmetric White Paper projections telling Blue and Red what they observe at the start of the next move.
 
 If bombing fails or logistics choke in `v2`, it has to happen because of the players' arguments, the numbers in the 1964 *Fact Book*, and the dice, not because a programmer tipped the scale with 1975 hindsight. Keeping hindsight out of the scoring code, however, is the easy half of the problem. The harder half is keeping it out of the language models themselves.
+
+<!-- ahh:nav:start -->
+---
+
+Previous: [The SIGMA Wargames, Part 2](20261228-the-sigma-wargames-part-2.md)  
+[Back to Autonomous History Hacks](../README.md) &middot; [Subscribe by email](../README.md#subscribe) &middot; [RSS feed](../feed.xml)
+<!-- ahh:nav:end -->
