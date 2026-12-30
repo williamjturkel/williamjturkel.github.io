@@ -16,6 +16,8 @@ Get new posts by email (choose every post or a monthly digest, unsubscribe anyti
 
 ### 2026
 
+* Dec 30 &middot; **[Building SIGMA II-64 v2, Part 2](posts/20261230-building-sigma-ii-64-v2-part-2.md)**  
+  Epistemic quarantine and the problem of implicit anachronism: separating 1964 knowledge from a 1965 game clock, building a two-layer temporal and conceptual auditor, calibrating persona guardrails, and adding an unprimed ethical audit.
 * Dec 29 &middot; **[Building SIGMA II-64 v2, Part 1](posts/20261229-building-sigma-ii-64-v2-part-1.md)**  
   Auditing an earlier prototype against the LBJ Library records, scaling the SIGMA source collection to 13.36 million words in SQLite, modeling American Red Team players, and replacing hindsight formulas with Matrix Game adjudication.
 * Dec 28 &middot; **[The SIGMA Wargames, Part 2](posts/20261228-the-sigma-wargames-part-2.md)**  

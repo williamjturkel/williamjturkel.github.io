@@ -23,5 +23,6 @@ If bombing fails or logistics choke in `v2`, it has to happen because of the pla
 ---
 
 Previous: [The SIGMA Wargames, Part 2](20261228-the-sigma-wargames-part-2.md)  
+Next: [Building SIGMA II-64 v2, Part 2](20261230-building-sigma-ii-64-v2-part-2.md)  
 [Back to Autonomous History Hacks](../README.md) &middot; [Subscribe by email](../README.md#subscribe) &middot; [RSS feed](../feed.xml)
 <!-- ahh:nav:end -->

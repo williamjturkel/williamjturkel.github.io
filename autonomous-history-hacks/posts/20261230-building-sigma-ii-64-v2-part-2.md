@@ -23,3 +23,10 @@ Because system prompts alone will not catch all four layers, `v2` uses defense i
 We paired the auditor with persona-specific worldview guardrails and pre-cutoff archival excerpts. Rather than telling a model to "sound like 1964," each senior official's prompt reflects their institutional role in September 1964 (McGeorge Bundy preserving presidential flexibility, Curtis LeMay rejecting piecemeal pressure, John McCone warning that bombing will not fix Saigon's politics), anchored by short passages verified to predate 1 September 1964. (An early draft suggested George Ball's October 1964 dissent memo as a style sample, which broke the cutoff rule twice over: it was written too late, and Ball was not even in SIGMA II-64.) We also decided against LoRA fine-tuning for now. Fine-tuning can nudge a model toward mid-century administrative prose, but it does not erase post-1964 history from base weights (what we came to call the 'knowledge erasure fallacy') and cannot substitute for hard retrieval quarantine or an auditor.
 
 One question remained: how do you test whether 21st-century moral priors are still shaping decisions? Rather than prompting agents to act recklessly or ignore humanitarian concerns, Alice Huang proposed an unprimed post-run Ethical and Humanitarian Audit. After a simulation finishes, a separate pass inspects the transcripts for whether agents spontaneously raised civilian-casualty frameworks or nuclear restraint, and whether they justified that restraint in 1964 terms (National Command Authority and fear of Chinese intervention) or modern ones. With the engine, archive views, auditor, and ethical audit in place, it was time to turn the simulation on and see what the models would do.
+
+<!-- ahh:nav:start -->
+---
+
+Previous: [Building SIGMA II-64 v2, Part 1](20261229-building-sigma-ii-64-v2-part-1.md)  
+[Back to Autonomous History Hacks](../README.md) &middot; [Subscribe by email](../README.md#subscribe) &middot; [RSS feed](../feed.xml)
+<!-- ahh:nav:end -->
