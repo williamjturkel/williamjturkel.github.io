@@ -28,5 +28,6 @@ One question remained: how do you test whether 21st-century moral priors are sti
 ---
 
 Previous: [Building SIGMA II-64 v2, Part 1](20261229-building-sigma-ii-64-v2-part-1.md)  
+Next: [Three Pilots and the Road to Monte Carlo, Part 1](20261231-three-pilots-and-the-road-to-monte-carlo-part-1.md)  
 [Back to Autonomous History Hacks](../README.md) &middot; [Subscribe by email](../README.md#subscribe) &middot; [RSS feed](../feed.xml)
 <!-- ahh:nav:end -->

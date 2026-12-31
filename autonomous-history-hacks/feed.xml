@@ -6,9 +6,22 @@
     <atom:link href="https://williamjturkel.net/autonomous-history-hacks/feed.xml" rel="self" type="application/rss+xml" />
     <description>AI methods for the infinite archive, by William J. Turkel.</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 -0500</lastBuildDate>
     <managingEditor>william.j.turkel@gmail.com (William J. Turkel)</managingEditor>
 
+    <item>
+      <title>Three Pilots and the Road to Monte Carlo, Part 1</title>
+      <link>https://williamjturkel.net/autonomous-history-hacks/posts/20261231-three-pilots-and-the-road-to-monte-carlo-part-1.html</link>
+      <guid isPermaLink="true">https://williamjturkel.net/autonomous-history-hacks/posts/20261231-three-pilots-and-the-road-to-monte-carlo-part-1.html</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 -0500</pubDate>
+      <author>william.j.turkel@gmail.com (William J. Turkel)</author>
+      <category>AI</category>
+      <category>SIGMA</category>
+      <category>Simulation</category>
+      <category>Wargaming</category>
+      <category>Visualization</category>
+      <description>Building a CLI-first analytical suite and browser explorer for SIGMA II-64 v2, running three live baseline pilots against the Room BC942A benchmark, and examining what emerged at n = 3 before scaling up.</description>
+    </item>
     <item>
       <title>Building SIGMA II-64 v2, Part 2</title>
       <link>https://williamjturkel.net/autonomous-history-hacks/posts/20261230-building-sigma-ii-64-v2-part-2.html</link>

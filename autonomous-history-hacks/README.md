@@ -16,6 +16,8 @@ Get new posts by email (choose every post or a monthly digest, unsubscribe anyti
 
 ### 2026
 
+* Dec 31 &middot; **[Three Pilots and the Road to Monte Carlo, Part 1](posts/20261231-three-pilots-and-the-road-to-monte-carlo-part-1.md)**  
+  Building a CLI-first analytical suite and browser explorer for SIGMA II-64 v2, running three live baseline pilots against the Room BC942A benchmark, and examining what emerged at n = 3 before scaling up.
 * Dec 30 &middot; **[Building SIGMA II-64 v2, Part 2](posts/20261230-building-sigma-ii-64-v2-part-2.md)**  
   Epistemic quarantine and the problem of implicit anachronism: separating 1964 knowledge from a 1965 game clock, building a two-layer temporal and conceptual auditor, calibrating persona guardrails, and adding an unprimed ethical audit.
 * Dec 29 &middot; **[Building SIGMA II-64 v2, Part 1](posts/20261229-building-sigma-ii-64-v2-part-1.md)**  
