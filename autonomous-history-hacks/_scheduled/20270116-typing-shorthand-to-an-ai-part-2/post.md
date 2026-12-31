@@ -1,0 +1,25 @@
+# Typing Shorthand to an AI, Part 2
+
+_January 16, 2027_  
+_Labels: AI, Shorthand, Linguistics, History, Vocabularies_
+
+<!-- ahh:summary Mining Emma Dearborn's 1930 Speedwriting Dictionary (17,905 headwords) as a social-historical fossil bed, comparing 1920s input-side compression against 2025 ASD-STE100 output-side disambiguation, and generating a 1,344-word Neo-Dearborn 2026 supplement. -->
+
+Before building a floating keyboard for 1924 Speedwriting, we needed a real dictionary behind it. With **Gemini 4 Neon (high effort)**, I pulled the open-access Internet Archive scans of Emma B. Dearborn's complete textbook and Charles E. Smith's 1930 *Speedwriting Dictionary* (compiled under Dearborn's direction) and mined all 210 dictionary pages into a clean machine-readable lexicon: 17,905 unique headwords, 15,312 unique outlines (85.7% unambiguous one-to-one), and 55.4% keystroke compression across the full book.
+
+Once that 1930 vocabulary was sitting cleanly in JSON, a side quest suggested itself. Brief English Systems marketed *Speedwriting* to commercial colleges and stenographic pools in New York and London, which makes the 1930 dictionary a dense snapshot of what an interwar office worker was expected to hear in dictation and transcribe without hesitation. How does that interwar vocational lexicon compare to 1930 Ogden Basic English and to 21st-century core, workplace, and controlled vocabularies, including ASD-STE100 (Simplified Technical English, Issue 9, 2025), which Andrej Karpathy recently pointed to as a target register for human-auditable LLM outputs?
+
+| Benchmark Vocabulary | Period | Entries | Covered by Dearborn 1930 | Mean Length | Latinate Affixes |
+| :--- | :--- | ---: | ---: | ---: | ---: |
+| Dearborn *Speedwriting Dictionary* | 1930 | 17,905 | 100.0% | 7.80 ch | 22.4% |
+| Ogden Basic English | 1930 | 850 | 84.7% | 5.23 ch | 7.5% |
+| NGSL Top 1,000 Lemmas | 21st c. | 1,000 | 88.9% | 6.38 ch *(core)* | 13.5% *(core)* |
+| Business Service List (BSL) | 21st c. | 1,718 | 67.7% | 8.14 ch | 24.4% |
+| ASD-STE100 Approved (Issue 9) | 2025 | 779 | 74.2% | 6.41 ch | 12.1% |
+| ASD-STE100 Banned / Unapproved | 2025 | 1,171 | 68.9% | 7.14 ch | 17.4% |
+
+Core English barely moved in a century (Dearborn 1930 still covers 88.9% of the top thousand modern lemmas), while the vocational middle shifted dramatically (dropping to 67.7% of the modern Business Service List and 66.5% of the TOEIC workplace list). More fun for a historian, 1,419 verified words in Dearborn 1930 never appear anywhere in the top 31,235 lemmas of 21st-century English. Together they read like a social-historical fossil bed of the interwar Atlantic: the clerical and telegraphic office (*amanuensis*, *mimeograph*, *multigraph*, *demurrage*, *fiduciary*, and mid-Atlantic doublets like *defense* and *defence*), material culture (*dirigible*, *magneto*, *gramophone*, *haberdashery*, *sarsaparilla*, and generic lowercase *kodak*), domestic hierarchy (*governess*, *tailoress*, *butler*, *dowry*), and the currents of the 1920s (*prohibition*, *temperance*, *saloon*, *mesmerism*, *phrenology*, *seance*, *occult*). Just as telling are the words that survived by changing jobs: in 1930, *hardware* (`h/wa`) meant ironmongery, *network* (`ntwk`) meant netting or railways, *cloud* (`klw`) was weather, and a *server* (`SV`) waited tables.
+
+Comparing Dearborn 1930 against ASD-STE100 also highlights two opposite philosophies of linguistic compression a century apart. Both 1930 and 21st-century business English lean heavily on long Latinate nouns (22.4% in Dearborn, 24.4% in BSL), whereas controlled vocabularies in both eras (1930 Ogden and 2025 ASD-STE100) strip English back to short Anglo-Saxon roots. Dearborn 1930 practices input-side lossy compression: it keeps the sprawling commercial lexicon intact (encoding 807 of the 1,171 words ASD-STE100 explicitly bans, from *abandon* and *assist* to *comprehensive* and *whilst*), deploys its affix algebra to digest those Latinate endings, and trusts human context at read-back. ASD-STE100 practices output-side controlled disambiguation, restricting prose to 779 approved words (one word, one part of speech, one meaning) so that humans auditing cheap machine text carry as little cognitive load as possible.
+
+Even safety engineering leaves a trace in the gaps: Dearborn 1930 includes *inflammable* (`nflmb`) but not *flammable*, alongside post-1930 absences like *algorithm*, *broadband*, *calibrate*, *database*, *interface*, *internet*, *outsource*, *spreadsheet*, and *workflow*. To make the keyboard usable for 2026 prompts without breaking Dearborn's historical grammar, we generated a 1,344-word Neo-Dearborn 2026 supplement by feeding those missing modern words straight through her 1924 prefix, suffix, and punctuation rules: *interface* becomes `Nfs`, *internet* `Nnt`, *broadband* `brdb-`, *calibrate* `klbr;`, *spreadsheet* `sprdZt`, and *productivity* `pdkv;`. With a unified lexicon covering both 1924 and 2026, we were ready to build the keyboard itself.
