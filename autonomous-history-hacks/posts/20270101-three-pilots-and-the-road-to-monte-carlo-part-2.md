@@ -7,10 +7,10 @@ _Labels: AI, SIGMA, Simulation, Wargaming, Archives_
 
 In the single-run drill-down tab of `sigma-explore`, each move opens onto a narrative outcome alongside buttons for the Senior Critique, the Unprimed Ethical Audit, and the Temporal Auditor Log. At the bottom of the Move 1 card for `gemini_v2_pilot_01` sat a row of yellow primary-source citation pills. Clicking a pill opened the corresponding declassified page in a side drawer, which looked reassuring until I started reading what was inside. The pills were not tied to any claim in the move text, and it was not obvious why half of those pages had been retrieved at all.
 
-[![Move 1 narrative outcome for gemini_v2_pilot_01 in the Single-Run Drill-Down view](selected/01-sigma-move1-drilldown-thumb.png)](selected/01-sigma-move1-drilldown.png)  
+[![Move 1 narrative outcome for gemini_v2_pilot_01 in the Single-Run Drill-Down view](../images/20270101-three-pilots-and-the-road-to-monte-carlo-part-2-01-sigma-move1-drilldown-thumb.png)](../images/20270101-three-pilots-and-the-road-to-monte-carlo-part-2-01-sigma-move1-drilldown.png)  
 _The Single-Run Drill-Down view in `sigma-explore` showing Move 1 outcomes for `gemini_v2_pilot_01`. Click for full size._
 
-[![Bottom of Move 1 showing the flat row of unattributed primary-source citation pills before the grounding fix](selected/02-sigma-move1-citation-pills-thumb.png)](selected/02-sigma-move1-citation-pills.png)  
+[![Bottom of Move 1 showing the flat row of unattributed primary-source citation pills before the grounding fix](../images/20270101-three-pilots-and-the-road-to-monte-carlo-part-2-02-sigma-move1-citation-pills-thumb.png)](../images/20270101-three-pilots-and-the-road-to-monte-carlo-part-2-02-sigma-move1-citation-pills.png)  
 _Before the grounding fix, Move 1 pooled Blue's, Red's, and Control's retrieved pages into a flat alphabetical row at the bottom, including Table of Contents and section-divider hits (`Fact Book Page 4` and `Page 193`). Click for full size._
 
 Asking **Gemini 4 Neon (high effort)** to inspect Move 1 turned up four bugs, all of which we fixed in the command-line layer first and then surfaced in the browser:
@@ -29,3 +29,10 @@ Around the same time, Google replaced Gemini 4 Hydrogen with Gemini Helium (`gem
 Rather than jumping straight to a hundred runs, we built a checkpointed batch runner (`bin/sigma-batch-sweep`) and ran a two-run live Batch API smoke test (`smoke_hn_001` ending at escalation 4.8, `smoke_hn_002` at 5.6). Measured cost landed at `$0.27` and `$0.29` per run (projecting `$28.17` for 100 runs), with zero temporal rejections across all six team moves and 100% substantive Vision-cleaned *Fact Book* citations (Pages 55, 187, 197, 228, and 233, with zero contents noise). The smoke test also caught one JSON formatting slip during Move 2 Control synthesis, which the automatic repair batch fixed live; we hardened the runner to allow two automatic repair rounds before scaling up.
 
 With the smoke test green, we launched the 100-run sweep (`runs_sweep_helium_neon_100`, seeds `19641001` through `19641100`, alongside the Room BC942A benchmark). Stage 1 uploaded 200 `gemini-helium` requests (a 3.6-megabyte JSONL batch) into Google's Batch API queue, with every stage persisted to `_batch_state.json` so an interruption can re-attach without double-billing. That is where I will pause for now: next, I have to sit down with the 100-run explorer and see what a hundred alternative springs of 1965 look like.
+
+<!-- ahh:nav:start -->
+---
+
+Previous: [Three Pilots and the Road to Monte Carlo, Part 1](20261231-three-pilots-and-the-road-to-monte-carlo-part-1.md)  
+[Back to Autonomous History Hacks](../README.md) &middot; [Subscribe by email](../README.md#subscribe) &middot; [RSS feed](../feed.xml)
+<!-- ahh:nav:end -->

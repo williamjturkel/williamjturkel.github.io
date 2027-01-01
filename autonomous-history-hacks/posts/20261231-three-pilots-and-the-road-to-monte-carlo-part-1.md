@@ -32,5 +32,6 @@ At roughly forty-five dollars for a hundred runs, a Monte Carlo sweep was within
 ---
 
 Previous: [Building SIGMA II-64 v2, Part 2](20261230-building-sigma-ii-64-v2-part-2.md)  
+Next: [Three Pilots and the Road to Monte Carlo, Part 2](20270101-three-pilots-and-the-road-to-monte-carlo-part-2.md)  
 [Back to Autonomous History Hacks](../README.md) &middot; [Subscribe by email](../README.md#subscribe) &middot; [RSS feed](../feed.xml)
 <!-- ahh:nav:end -->

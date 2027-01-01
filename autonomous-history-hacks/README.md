@@ -14,6 +14,10 @@ Get new posts by email (choose every post or a monthly digest, unsubscribe anyti
 
 ## Posts
 
+### 2027
+
+* Jan 1 &middot; **[Three Pilots and the Road to Monte Carlo, Part 2](posts/20270101-three-pilots-and-the-road-to-monte-carlo-part-2.md)**  
+  Auditing Move 1 primary-source citations in the browser explorer, re-transcribing 476 core LBJ Library pages with Gemini Vision, switching to Gemini Helium on the Batch API, running a 2-run smoke test, and launching a checkpointed 100-run Monte Carlo sweep.
 ### 2026
 
 * Dec 31 &middot; **[Three Pilots and the Road to Monte Carlo, Part 1](posts/20261231-three-pilots-and-the-road-to-monte-carlo-part-1.md)**  

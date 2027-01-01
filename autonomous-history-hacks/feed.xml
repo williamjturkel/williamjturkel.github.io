@@ -6,9 +6,22 @@
     <atom:link href="https://williamjturkel.net/autonomous-history-hacks/feed.xml" rel="self" type="application/rss+xml" />
     <description>AI methods for the infinite archive, by William J. Turkel.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:00:00 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:00:00 -0500</lastBuildDate>
     <managingEditor>william.j.turkel@gmail.com (William J. Turkel)</managingEditor>
 
+    <item>
+      <title>Three Pilots and the Road to Monte Carlo, Part 2</title>
+      <link>https://williamjturkel.net/autonomous-history-hacks/posts/20270101-three-pilots-and-the-road-to-monte-carlo-part-2.html</link>
+      <guid isPermaLink="true">https://williamjturkel.net/autonomous-history-hacks/posts/20270101-three-pilots-and-the-road-to-monte-carlo-part-2.html</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 -0500</pubDate>
+      <author>william.j.turkel@gmail.com (William J. Turkel)</author>
+      <category>AI</category>
+      <category>SIGMA</category>
+      <category>Simulation</category>
+      <category>Wargaming</category>
+      <category>Archives</category>
+      <description>Auditing Move 1 primary-source citations in the browser explorer, re-transcribing 476 core LBJ Library pages with Gemini Vision, switching to Gemini Helium on the Batch API, running a 2-run smoke test, and launching a checkpointed 100-run Monte Carlo sweep.</description>
+    </item>
     <item>
       <title>Three Pilots and the Road to Monte Carlo, Part 1</title>
       <link>https://williamjturkel.net/autonomous-history-hacks/posts/20261231-three-pilots-and-the-road-to-monte-carlo-part-1.html</link>
